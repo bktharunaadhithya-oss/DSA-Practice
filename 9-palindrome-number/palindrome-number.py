@@ -4,7 +4,7 @@ class Solution(object):
         :type x: int
         :rtype: bool
         """
-        s=str(x)
-        r=s[::-1]
-        return s==r
+        if x<0:
+            return False
+        return str(x)==str(x)[::-1]
         
