@@ -4,8 +4,8 @@ class Solution(object):
         :type x: int
         :rtype: int
         """
-        i=0
-        while i*i<=x:
-            i+=1
-        return i-1
+        i=x
+        while i*i>x:
+            i=(i+x//i)//2
+        return i
         
