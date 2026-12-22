@@ -21,7 +21,7 @@ class Solution(object):
                 for i in range(r,l-1,-1):
                     m1.append(m[b][i])
                 b-=1
-            if l<=r:
+            if l<=r:                
                 for i in range(b,t-1,-1):
                     m1.append(m[i][l])
                 l+=1
