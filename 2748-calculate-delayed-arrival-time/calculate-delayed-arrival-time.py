@@ -5,4 +5,4 @@ class Solution(object):
         :type delayedTime: int
         :rtype: int
         """
-        return (a+d) % 24
+        return (a+d)%24
